@@ -4,3 +4,46 @@ DOMAIN-SUFFIX,zainvest.group
 DOMAIN-SUFFIX,zajourney.com
 DOMAIN-SUFFIX,zaticdn.com
 DOMAIN-SUFFIX,guardease.com
+
+# === com.ifast.gb ===
+DOMAIN-SUFFIX,alibaba.com
+DOMAIN-SUFFIX,alidns.com
+DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,app-analytics-services.com
+DOMAIN-SUFFIX,azure.com
+DOMAIN-SUFFIX,fsm.global
+DOMAIN-SUFFIX,fundsupermart.com
+DOMAIN-SUFFIX,ifastgb.com
+DOMAIN-SUFFIX,microsoft.com
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,zamcs.com
+DOMAIN-SUFFIX,zimperium.com
+
+# === hk.com.hsbc.hsbchkmobilebanking ===
+DOMAIN-SUFFIX,awswaf.com
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,eum-appdynamics.com
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,liveperson.net
+DOMAIN-SUFFIX,lpsnmedia.net
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,sectigo.com
+DOMAIN-SUFFIX,tealiumiq.com
+DOMAIN-SUFFIX,vv1865.com
+DOMAIN-SUFFIX,we-stats.com
+DOMAIN-SUFFIX,zimperium.com
+
+# === com.hangseng.rbmobileapp ===
+DOMAIN-SUFFIX,awswaf.com
+DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,eum-appdynamics.com
+DOMAIN-SUFFIX,hangseng.com
+DOMAIN-SUFFIX,hsbc.com.hk
+DOMAIN-SUFFIX,medallia.com
+DOMAIN-SUFFIX,medallia.eu
+DOMAIN-SUFFIX,online-metrix.net
+DOMAIN-SUFFIX,tealiumiq.com
+DOMAIN-SUFFIX,tiqcdn.com
+DOMAIN-SUFFIX,we-stats.com
+DOMAIN-SUFFIX,zimperium.com
+
